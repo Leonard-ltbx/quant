@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "腾讯财经公开行情",
   "source_endpoint": "qt.gtimg.cn",
-  "generated_at": "2026-12-10T22:59:33+08:00",
-  "generated_at_display": "2026-12-10 22:59:33",
+  "generated_at": "2026-12-12T00:01:11+08:00",
+  "generated_at_display": "2026-12-12 00:01:11",
   "method": "行情字段规则评分（涨跌幅、量比、换手率、PE、PB），非AI预测",
   "disclaimer": "数据仅供研究与功能演示，不构成任何投资建议。",
   "watchlist_size": 6,
@@ -21,364 +21,399 @@
     "rule": "每20个交易日，以过去20日收益率排序，等权持有前2只；信号只使用当时及以前数据",
     "transaction_cost_rate": 0.0003,
     "benchmark": "沪深300",
-    "start_date": "2025-09-11",
-    "end_date": "2026-12-10",
-    "trading_days": 300,
+    "start_date": "2025-09-15",
+    "end_date": "2026-12-11",
+    "trading_days": 299,
     "rebalance_count": 15,
-    "total_return_pct": 23.95,
-    "annualized_return_pct": 19.77,
-    "benchmark_return_pct": -11.68,
-    "max_drawdown_pct": -15.03,
-    "sharpe_ratio": 0.94,
-    "daily_win_rate_pct": 48.0,
+    "total_return_pct": 21.28,
+    "annualized_return_pct": 17.66,
+    "benchmark_return_pct": -11.99,
+    "max_drawdown_pct": -17.01,
+    "sharpe_ratio": 0.86,
+    "daily_win_rate_pct": 47.49,
     "equity_curve": [
       {
-        "date": "2025-09-11",
+        "date": "2025-09-15",
         "value": 1.0
       },
       {
-        "date": "2025-09-18",
-        "value": 1.04933
+        "date": "2025-09-22",
+        "value": 1.000502
       },
       {
-        "date": "2025-09-25",
-        "value": 1.075865
+        "date": "2025-09-29",
+        "value": 1.040919
       },
       {
-        "date": "2025-10-10",
-        "value": 1.058025
+        "date": "2025-10-14",
+        "value": 0.984705
       },
       {
-        "date": "2025-10-17",
-        "value": 1.033767
+        "date": "2025-10-21",
+        "value": 1.013889
       },
       {
-        "date": "2025-10-24",
-        "value": 1.089084
+        "date": "2025-10-28",
+        "value": 1.034091
       },
       {
-        "date": "2025-10-31",
-        "value": 1.092949
+        "date": "2025-11-04",
+        "value": 1.034859
       },
       {
-        "date": "2025-11-07",
-        "value": 1.113309
+        "date": "2025-11-11",
+        "value": 1.046867
       },
       {
-        "date": "2025-11-14",
-        "value": 1.144132
+        "date": "2025-11-18",
+        "value": 1.050556
       },
       {
-        "date": "2025-11-21",
-        "value": 1.093955
+        "date": "2025-11-25",
+        "value": 1.05836
       },
       {
-        "date": "2025-11-28",
-        "value": 1.106969
+        "date": "2025-12-02",
+        "value": 1.072174
       },
       {
-        "date": "2025-12-05",
-        "value": 1.148735
+        "date": "2025-12-09",
+        "value": 1.097333
       },
       {
-        "date": "2025-12-12",
-        "value": 1.131288
+        "date": "2025-12-16",
+        "value": 1.136845
       },
       {
-        "date": "2025-12-19",
-        "value": 1.176102
+        "date": "2025-12-23",
+        "value": 1.156352
       },
       {
-        "date": "2025-12-26",
-        "value": 1.192892
+        "date": "2025-12-30",
+        "value": 1.144463
       },
       {
-        "date": "2026-01-06",
-        "value": 1.220483
+        "date": "2026-01-08",
+        "value": 1.160226
       },
       {
-        "date": "2026-01-13",
-        "value": 1.147007
+        "date": "2026-01-15",
+        "value": 1.121206
       },
       {
-        "date": "2026-01-20",
-        "value": 1.117188
+        "date": "2026-01-22",
+        "value": 1.078182
       },
       {
-        "date": "2026-01-27",
-        "value": 1.093305
+        "date": "2026-01-29",
+        "value": 1.146267
       },
       {
-        "date": "2026-02-03",
-        "value": 1.158804
+        "date": "2026-02-05",
+        "value": 1.187406
       },
       {
-        "date": "2026-02-10",
-        "value": 1.185633
+        "date": "2026-02-12",
+        "value": 1.15335
       },
       {
-        "date": "2026-02-25",
-        "value": 1.176311
+        "date": "2026-02-27",
+        "value": 1.08692
       },
       {
-        "date": "2026-03-04",
-        "value": 1.112383
+        "date": "2026-03-06",
+        "value": 1.086989
       },
       {
-        "date": "2026-03-11",
-        "value": 1.121435
+        "date": "2026-03-13",
+        "value": 1.15703
       },
       {
-        "date": "2026-03-18",
-        "value": 1.146972
+        "date": "2026-03-20",
+        "value": 1.194204
       },
       {
-        "date": "2026-03-25",
-        "value": 1.130683
+        "date": "2026-03-27",
+        "value": 1.194048
       },
       {
-        "date": "2026-04-01",
-        "value": 1.150719
+        "date": "2026-04-03",
+        "value": 1.149354
       },
       {
-        "date": "2026-04-09",
-        "value": 1.119705
+        "date": "2026-04-13",
+        "value": 1.203802
       },
       {
-        "date": "2026-04-16",
-        "value": 1.221507
+        "date": "2026-04-20",
+        "value": 1.226319
       },
       {
-        "date": "2026-04-23",
-        "value": 1.226401
+        "date": "2026-04-27",
+        "value": 1.238956
       },
       {
-        "date": "2026-04-30",
-        "value": 1.232802
+        "date": "2026-05-07",
+        "value": 1.266225
       },
       {
-        "date": "2026-05-12",
-        "value": 1.21898
+        "date": "2026-05-14",
+        "value": 1.247873
       },
       {
-        "date": "2026-05-19",
-        "value": 1.207485
+        "date": "2026-05-21",
+        "value": 1.222921
       },
       {
-        "date": "2026-05-26",
-        "value": 1.189625
+        "date": "2026-05-28",
+        "value": 1.208692
       },
       {
-        "date": "2026-06-02",
-        "value": 1.243497
+        "date": "2026-06-04",
+        "value": 1.225661
       },
       {
-        "date": "2026-06-09",
-        "value": 1.236637
+        "date": "2026-06-11",
+        "value": 1.208695
       },
       {
-        "date": "2026-06-16",
-        "value": 1.211185
+        "date": "2026-06-18",
+        "value": 1.167699
       },
       {
-        "date": "2026-06-24",
-        "value": 1.13708
+        "date": "2026-06-26",
+        "value": 1.151358
       },
       {
-        "date": "2026-07-01",
-        "value": 1.128647
+        "date": "2026-07-03",
+        "value": 1.1894
       },
       {
-        "date": "2026-07-08",
-        "value": 1.161299
+        "date": "2026-07-10",
+        "value": 1.214802
       },
       {
-        "date": "2026-07-15",
-        "value": 1.191151
+        "date": "2026-07-17",
+        "value": 1.262363
       },
       {
-        "date": "2026-07-22",
-        "value": 1.23184
+        "date": "2026-07-24",
+        "value": 1.298368
       },
       {
-        "date": "2026-07-29",
-        "value": 1.255594
+        "date": "2026-07-31",
+        "value": 1.349024
       },
       {
-        "date": "2026-08-05",
-        "value": 1.237715
+        "date": "2026-08-07",
+        "value": 1.296855
       },
       {
-        "date": "2026-08-12",
-        "value": 1.246657
+        "date": "2026-08-14",
+        "value": 1.309327
       },
       {
-        "date": "2026-08-19",
-        "value": 1.222713
+        "date": "2026-08-21",
+        "value": 1.270973
       },
       {
-        "date": "2026-08-26",
-        "value": 1.204984
+        "date": "2026-08-28",
+        "value": 1.245831
       },
       {
-        "date": "2026-09-02",
-        "value": 1.152993
+        "date": "2026-09-04",
+        "value": 1.231305
       },
       {
-        "date": "2026-09-09",
-        "value": 1.131233
+        "date": "2026-09-11",
+        "value": 1.170174
       },
       {
-        "date": "2026-09-16",
-        "value": 1.111268
+        "date": "2026-09-18",
+        "value": 1.143175
       },
       {
-        "date": "2026-09-23",
-        "value": 1.110667
+        "date": "2026-09-28",
+        "value": 1.133528
       },
       {
-        "date": "2026-10-08",
-        "value": 1.113272
+        "date": "2026-10-12",
+        "value": 1.17218
       },
       {
-        "date": "2026-10-15",
-        "value": 1.116572
+        "date": "2026-10-19",
+        "value": 1.158887
       },
       {
-        "date": "2026-10-22",
-        "value": 1.107697
+        "date": "2026-10-26",
+        "value": 1.173294
       },
       {
-        "date": "2026-10-29",
-        "value": 1.137486
+        "date": "2026-11-02",
+        "value": 1.17201
       },
       {
-        "date": "2026-11-05",
-        "value": 1.173001
+        "date": "2026-11-09",
+        "value": 1.173738
       },
       {
-        "date": "2026-11-12",
-        "value": 1.157301
+        "date": "2026-11-16",
+        "value": 1.170862
       },
       {
-        "date": "2026-11-19",
-        "value": 1.223641
+        "date": "2026-11-23",
+        "value": 1.173443
       },
       {
-        "date": "2026-11-26",
-        "value": 1.224274
+        "date": "2026-11-30",
+        "value": 1.177554
       },
       {
-        "date": "2026-12-03",
-        "value": 1.206631
+        "date": "2026-12-07",
+        "value": 1.215003
       },
       {
-        "date": "2026-12-10",
-        "value": 1.239543
+        "date": "2026-12-11",
+        "value": 1.212819
       }
     ]
   },
   "quotes": [
     {
-      "code": "000858",
-      "name": "五 粮 液",
-      "price": 79.24,
-      "pre_close": 77.0,
-      "open": 76.67,
-      "volume": 45566600.0,
-      "change_amount": 2.24,
-      "change_pct": 2.91,
-      "high": 79.4,
-      "low": 76.58,
-      "turnover_rate": 1.17,
-      "pe_ratio": 25.23,
-      "amplitude": 3.66,
-      "circ_mv_billion": 3075.71,
-      "total_mv_billion": 3075.79,
-      "pb_ratio": 2.6,
-      "volume_ratio": 1.37,
-      "quote_time": "20261210161445",
-      "score": 73,
+      "code": "300750",
+      "name": "宁德时代",
+      "price": 206.34,
+      "pre_close": 202.12,
+      "open": 198.8,
+      "volume": 55160300.0,
+      "change_amount": 4.22,
+      "change_pct": 2.09,
+      "high": 207.48,
+      "low": 197.8,
+      "turnover_rate": 1.29,
+      "pe_ratio": 10.89,
+      "amplitude": 4.79,
+      "circ_mv_billion": 8791.36,
+      "total_mv_billion": 9547.87,
+      "pb_ratio": 2.47,
+      "volume_ratio": 1.27,
+      "quote_time": "20261211161442",
+      "score": 68,
       "signal": "规则评分偏强",
       "factors": {
-        "momentum_20d_pct": 9.1,
-        "momentum_60d_pct": 11.35,
-        "annualized_volatility_20d_pct": 21.41,
-        "price_vs_ma20_pct": 7.37,
-        "max_drawdown_60d_pct": -6.09,
+        "momentum_20d_pct": -13.19,
+        "momentum_60d_pct": -38.96,
+        "annualized_volatility_20d_pct": 44.7,
+        "price_vs_ma20_pct": -5.11,
+        "max_drawdown_60d_pct": -40.8,
         "scores": {
-          "momentum": 68,
-          "trend": 72,
-          "valuation": 60,
-          "low_volatility": 68
+          "momentum": 24,
+          "trend": 35,
+          "valuation": 70,
+          "low_volatility": 33
         }
       }
     },
     {
-      "code": "300750",
-      "name": "宁德时代",
-      "price": 202.12,
-      "pre_close": 199.58,
-      "open": 201.58,
-      "volume": 45255000.0,
-      "change_amount": 2.54,
-      "change_pct": 1.27,
-      "high": 204.98,
-      "low": 200.0,
-      "turnover_rate": 1.06,
-      "pe_ratio": 10.66,
-      "amplitude": 2.5,
-      "circ_mv_billion": 8611.56,
-      "total_mv_billion": 9352.6,
-      "pb_ratio": 2.42,
-      "volume_ratio": 1.08,
-      "quote_time": "20261210161445",
-      "score": 63,
+      "code": "600519",
+      "name": "贵州茅台",
+      "price": 1542.0,
+      "pre_close": 1525.52,
+      "open": 1538.68,
+      "volume": 4968500.0,
+      "change_amount": 16.48,
+      "change_pct": 1.08,
+      "high": 1550.0,
+      "low": 1510.6,
+      "turnover_rate": 0.4,
+      "pe_ratio": 23.46,
+      "amplitude": 2.58,
+      "circ_mv_billion": 19276.26,
+      "total_mv_billion": 19276.26,
+      "pb_ratio": 7.11,
+      "volume_ratio": 1.23,
+      "quote_time": "20261211161459",
+      "score": 60,
       "signal": "规则评分偏强",
       "factors": {
-        "momentum_20d_pct": -15.78,
-        "momentum_60d_pct": -40.0,
-        "annualized_volatility_20d_pct": 43.5,
-        "price_vs_ma20_pct": -7.72,
-        "max_drawdown_60d_pct": -40.96,
+        "momentum_20d_pct": 7.44,
+        "momentum_60d_pct": 19.99,
+        "annualized_volatility_20d_pct": 20.54,
+        "price_vs_ma20_pct": 3.95,
+        "max_drawdown_60d_pct": -5.25,
         "scores": {
-          "momentum": 18,
-          "trend": 27,
+          "momentum": 65,
+          "trend": 62,
+          "valuation": 45,
+          "low_volatility": 69
+        }
+      }
+    },
+    {
+      "code": "000333",
+      "name": "美的集团",
+      "price": 93.31,
+      "pre_close": 92.78,
+      "open": 92.16,
+      "volume": 29942100.0,
+      "change_amount": 0.53,
+      "change_pct": 0.57,
+      "high": 94.01,
+      "low": 92.16,
+      "turnover_rate": 0.44,
+      "pe_ratio": 14.71,
+      "amplitude": 1.99,
+      "circ_mv_billion": 6288.02,
+      "total_mv_billion": 6981.57,
+      "pb_ratio": 3.38,
+      "volume_ratio": 1.0,
+      "quote_time": "20261211161424",
+      "score": 59,
+      "signal": "规则评分中性",
+      "factors": {
+        "momentum_20d_pct": 3.6,
+        "momentum_60d_pct": 8.86,
+        "annualized_volatility_20d_pct": 20.04,
+        "price_vs_ma20_pct": 0.28,
+        "max_drawdown_60d_pct": -8.22,
+        "scores": {
+          "momentum": 57,
+          "trend": 51,
           "valuation": 70,
-          "low_volatility": 35
+          "low_volatility": 70
         }
       }
     },
     {
       "code": "601318",
       "name": "中国平安",
-      "price": 55.0,
+      "price": 54.98,
       "pre_close": 55.0,
-      "open": 55.05,
-      "volume": 48565600.0,
-      "change_amount": 0.0,
-      "change_pct": 0.0,
-      "high": 55.83,
-      "low": 54.71,
-      "turnover_rate": 0.46,
+      "open": 55.4,
+      "volume": 54760200.0,
+      "change_amount": -0.02,
+      "change_pct": -0.04,
+      "high": 55.44,
+      "low": 54.5,
+      "turnover_rate": 0.51,
       "pe_ratio": 10.1,
-      "amplitude": 2.04,
-      "circ_mv_billion": 5863.04,
-      "total_mv_billion": 9959.2,
+      "amplitude": 1.71,
+      "circ_mv_billion": 5860.9,
+      "total_mv_billion": 9955.58,
       "pb_ratio": 0.95,
-      "volume_ratio": 1.0,
-      "quote_time": "20261210161456",
-      "score": 56,
+      "volume_ratio": 1.09,
+      "quote_time": "20261211161440",
+      "score": 57,
       "signal": "规则评分中性",
       "factors": {
-        "momentum_20d_pct": 3.13,
-        "momentum_60d_pct": -0.51,
-        "annualized_volatility_20d_pct": 19.66,
-        "price_vs_ma20_pct": -0.04,
-        "max_drawdown_60d_pct": -8.25,
+        "momentum_20d_pct": 2.19,
+        "momentum_60d_pct": -0.97,
+        "annualized_volatility_20d_pct": 19.48,
+        "price_vs_ma20_pct": -0.18,
+        "max_drawdown_60d_pct": -7.09,
         "scores": {
-          "momentum": 56,
-          "trend": 50,
+          "momentum": 54,
+          "trend": 49,
           "valuation": 80,
           "low_volatility": 71
         }
@@ -387,32 +422,32 @@
     {
       "code": "600036",
       "name": "招商银行",
-      "price": 42.47,
-      "pre_close": 42.56,
-      "open": 42.52,
-      "volume": 84548200.0,
-      "change_amount": -0.09,
-      "change_pct": -0.21,
-      "high": 42.7,
-      "low": 42.29,
-      "turnover_rate": 0.41,
+      "price": 42.51,
+      "pre_close": 42.47,
+      "open": 42.65,
+      "volume": 104389900.0,
+      "change_amount": 0.04,
+      "change_pct": 0.09,
+      "high": 42.98,
+      "low": 42.39,
+      "turnover_rate": 0.51,
       "pe_ratio": 7.01,
-      "amplitude": 0.96,
-      "circ_mv_billion": 8761.11,
-      "total_mv_billion": 10710.87,
+      "amplitude": 1.39,
+      "circ_mv_billion": 8769.36,
+      "total_mv_billion": 10720.96,
       "pb_ratio": 0.91,
-      "volume_ratio": 0.87,
-      "quote_time": "20261210161457",
-      "score": 54,
+      "volume_ratio": 1.02,
+      "quote_time": "20261211161442",
+      "score": 57,
       "signal": "规则评分中性",
       "factors": {
-        "momentum_20d_pct": -0.38,
-        "momentum_60d_pct": 3.59,
-        "annualized_volatility_20d_pct": 14.9,
-        "price_vs_ma20_pct": -0.82,
+        "momentum_20d_pct": -0.98,
+        "momentum_60d_pct": 2.26,
+        "annualized_volatility_20d_pct": 14.66,
+        "price_vs_ma20_pct": -0.68,
         "max_drawdown_60d_pct": -4.57,
         "scores": {
-          "momentum": 49,
+          "momentum": 48,
           "trend": 48,
           "valuation": 80,
           "low_volatility": 78
@@ -420,72 +455,37 @@
       }
     },
     {
-      "code": "000333",
-      "name": "美的集团",
-      "price": 92.78,
-      "pre_close": 92.6,
-      "open": 92.29,
-      "volume": 19992200.0,
-      "change_amount": 0.18,
-      "change_pct": 0.19,
-      "high": 93.44,
-      "low": 92.1,
-      "turnover_rate": 0.29,
-      "pe_ratio": 14.92,
-      "amplitude": 1.45,
-      "circ_mv_billion": 6389.86,
-      "total_mv_billion": 7079.47,
-      "pb_ratio": 3.24,
-      "volume_ratio": 0.63,
-      "quote_time": "20261210161500",
-      "score": 53,
-      "signal": "规则评分中性",
-      "factors": {
-        "momentum_20d_pct": 6.03,
-        "momentum_60d_pct": 8.47,
-        "annualized_volatility_20d_pct": 22.26,
-        "price_vs_ma20_pct": -0.12,
-        "max_drawdown_60d_pct": -8.22,
-        "scores": {
-          "momentum": 62,
-          "trend": 50,
-          "valuation": 70,
-          "low_volatility": 67
-        }
-      }
-    },
-    {
-      "code": "600519",
-      "name": "贵州茅台",
-      "price": 1525.52,
-      "pre_close": 1523.0,
-      "open": 1520.0,
-      "volume": 2897600.0,
-      "change_amount": 2.52,
-      "change_pct": 0.17,
-      "high": 1533.0,
-      "low": 1510.8,
-      "turnover_rate": 0.23,
-      "pe_ratio": 23.21,
-      "amplitude": 1.46,
-      "circ_mv_billion": 19070.24,
-      "total_mv_billion": 19070.24,
-      "pb_ratio": 7.03,
-      "volume_ratio": 0.72,
-      "quote_time": "20261210161451",
+      "code": "000858",
+      "name": "五 粮 液",
+      "price": 77.61,
+      "pre_close": 79.24,
+      "open": 78.98,
+      "volume": 45446300.0,
+      "change_amount": -1.63,
+      "change_pct": -2.06,
+      "high": 79.23,
+      "low": 77.0,
+      "turnover_rate": 1.17,
+      "pe_ratio": 24.71,
+      "amplitude": 2.81,
+      "circ_mv_billion": 3012.44,
+      "total_mv_billion": 3012.52,
+      "pb_ratio": 2.54,
+      "volume_ratio": 1.17,
+      "quote_time": "20261211161445",
       "score": 51,
       "signal": "规则评分中性",
       "factors": {
-        "momentum_20d_pct": 8.17,
-        "momentum_60d_pct": 18.18,
-        "annualized_volatility_20d_pct": 21.0,
-        "price_vs_ma20_pct": 3.21,
-        "max_drawdown_60d_pct": -5.25,
+        "momentum_20d_pct": 5.76,
+        "momentum_60d_pct": 10.12,
+        "annualized_volatility_20d_pct": 23.04,
+        "price_vs_ma20_pct": 4.86,
+        "max_drawdown_60d_pct": -6.09,
         "scores": {
-          "momentum": 66,
-          "trend": 60,
-          "valuation": 45,
-          "low_volatility": 68
+          "momentum": 62,
+          "trend": 65,
+          "valuation": 60,
+          "low_volatility": 65
         }
       }
     }
