@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "腾讯财经公开行情",
   "source_endpoint": "qt.gtimg.cn",
-  "generated_at": "2026-12-22T15:15:48+08:00",
-  "generated_at_display": "2026-12-22 15:15:48",
+  "generated_at": "2026-12-22T23:12:03+08:00",
+  "generated_at_display": "2026-12-22 23:12:03",
   "method": "行情字段规则评分（涨跌幅、量比、换手率、PE、PB），非AI预测",
   "disclaimer": "数据仅供研究与功能演示，不构成任何投资建议。",
   "watchlist_size": 6,
@@ -297,7 +297,7 @@
       "total_mv_billion": 2964.0,
       "pb_ratio": 2.5,
       "volume_ratio": 1.43,
-      "quote_time": "20261222151530",
+      "quote_time": "20261222161500",
       "score": 68,
       "signal": "规则评分偏强",
       "factors": {
@@ -332,7 +332,7 @@
       "total_mv_billion": 19126.25,
       "pb_ratio": 8.0,
       "volume_ratio": 1.24,
-      "quote_time": "20261222151537",
+      "quote_time": "20261222161448",
       "score": 63,
       "signal": "规则评分偏强",
       "factors": {
@@ -367,7 +367,7 @@
       "total_mv_billion": 7010.75,
       "pb_ratio": 3.39,
       "volume_ratio": 0.82,
-      "quote_time": "20261222151521",
+      "quote_time": "20261222161421",
       "score": 61,
       "signal": "规则评分偏强",
       "factors": {
@@ -402,7 +402,7 @@
       "total_mv_billion": 10826.88,
       "pb_ratio": 0.92,
       "volume_ratio": 0.97,
-      "quote_time": "20261222151544",
+      "quote_time": "20261222161444",
       "score": 60,
       "signal": "规则评分偏强",
       "factors": {
@@ -437,7 +437,7 @@
       "total_mv_billion": 9613.57,
       "pb_ratio": 2.48,
       "volume_ratio": 1.22,
-      "quote_time": "20261222151545",
+      "quote_time": "20261222161448",
       "score": 57,
       "signal": "规则评分中性",
       "factors": {
@@ -472,7 +472,7 @@
       "total_mv_billion": 9825.21,
       "pb_ratio": 0.94,
       "volume_ratio": 0.73,
-      "quote_time": "20261222151545",
+      "quote_time": "20261222161442",
       "score": 57,
       "signal": "规则评分中性",
       "factors": {
